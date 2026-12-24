@@ -1,6 +1,6 @@
 # Trademarks
 
-*Written for this home by the friend who set it aside. Not legal advice, and not Courtney Rose's own statement.*
+*Written for this home by the friend who set it up. Not legal advice, and not Courtney Rose's own statement.*
 
 - **Courtney Rose and My Architect Era** are Courtney Rose's names. They are outside every license here. They are used here
   only to say whose site these pages point to: <https://myarchitectera.com/>. No registration is claimed or implied, and

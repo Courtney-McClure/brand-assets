@@ -1,6 +1,6 @@
 # <img src="assets/icons/fingerprint.svg" width="24" height="24" alt=""> Provenance: where every file came from
 
-**Every picture here was drawn by the lab for this home, or is an openly licensed icon.** Nothing was taken from
+**Every picture in this repository was drawn by the lab for this home, or is an openly licensed icon.** Nothing was taken from
 myarchitectera.com, from any other organization's pages or from any photograph.
 
 | File | What it is | Where it came from | When |
@@ -20,6 +20,6 @@ myarchitectera.com, from any other organization's pages or from any photograph.
 
 ## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> When a file arrives
 
-A helper adds one row for it: the file's name, what it shows, where it came from, who provided it and the date. Nothing of
-Courtney Rose's is added except by Courtney Rose, or on Courtney Rose's word. A picture is shown in public only after a person
+A helper adds one row for it: the file's name, what it shows, where it came from, who provided it and the date. A picture
+of Courtney Rose's comes only from a page Courtney Rose publishes, at web size, and one word takes it down. A picture is shown in public only after a person
 approves its folder in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).

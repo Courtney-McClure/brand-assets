@@ -9,18 +9,18 @@
 
 ![Mark](https://img.shields.io/badge/Mark-a_placeholder-a3218e?style=flat-square)
 ![From Courtney Rose](https://img.shields.io/badge/From_Courtney_Rose-nothing-330a2c?style=flat-square)
-![Set aside](https://img.shields.io/badge/Set_aside-2026--12--23-6f1761?style=flat-square)
+![Set up](https://img.shields.io/badge/Set_up-2026--12--23-6f1761?style=flat-square)
 ![For](https://img.shields.io/badge/For-Courtney_Rose-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** Courtney-McClure › `brand-assets` · public · `main` is the working branch
 
 </div>
 
-**Set aside by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here is agreed, and nothing here speaks for Courtney Rose. The place to go is <https://myarchitectera.com/>.
+**Set up for Courtney Rose by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub).** This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose. Courtney Rose's own site is <https://myarchitectera.com/>.
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** Shelves for art, almost empty. The lab drew one placeholder mark so that these pages have a tab icon. Nothing of Courtney Rose's is here.
+1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** Shelves for art, almost empty. The lab drew one placeholder mark so that these pages have a tab icon. Nothing of Courtney Rose's is on these shelves.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone who wants to know where a picture on these pages came from.
 3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The placeholder is Courtney Rose's to replace or refuse, with one word.
 
@@ -29,7 +29,7 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="logo/open-ring-placeholder-on-dark.svg"><img src="logo/open-ring-placeholder.svg" width="140" height="140" alt="The open ring: twelve plum strokes round a circle, short beside an opening at the right and long at the back."></picture></p>
 
 **The open ring.** Sixteen places round a circle, like the hours of a day. Twelve hold a stroke, one for each repository
-here. Four are left open, because nothing about this home has been decided. It is not a logo, and it is not Courtney Rose's.
+here. Four are left open, for what Courtney Rose may put there. It is not a logo, and it is not Courtney Rose's.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
@@ -39,7 +39,7 @@ here. Four are left open, because nothing about this home has been decided. It i
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | what the placeholder is for, and how it leaves |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what the licenses cover, and what they leave out |
 | [`logo/`](logo/) | the placeholder, in four files. No mark of Courtney Rose's |
-| `photos/`, `art/` | nothing. No photograph or likeness is used anywhere in this home |
+| `photos/`, `art/` | nothing. The one photograph this home uses is on the CV site, with its own [`PROVENANCE.md`](https://github.com/Courtney-McClure/Courtney-McClure.github.io/blob/main/public/pictures/PROVENANCE.md) |
 | `banner/`, `assets/` | banners and icons |
 | [`scripts/draw-hours.py`](scripts/draw-hours.py) | draws the ring and every banner, from six colors and one figure |
 
