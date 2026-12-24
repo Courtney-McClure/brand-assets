@@ -1,8 +1,12 @@
 <!-- unofficial:start -->
 > [!IMPORTANT]
-> **Unofficial. This is not Courtney Rose's account, site or repository.** This home was made by a friend, Christopher
-> ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Courtney Rose. Courtney Rose has not been asked, and has not agreed to anything here.
-> The real front door is Courtney Rose's own site: **<https://myarchitectera.com/>**. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+> **Unofficial. This is not Courtney Rose's account, site or repository.** A friend, Christopher
+> ([drasticstatic](https://github.com/drasticstatic) on GitHub), made it as a tribute, beside Courtney Rose's own site.
+> **Courtney Rose has not been asked, and has not agreed to anything here.**
+>
+> **The real front door is Courtney Rose's own site: <https://myarchitectera.com/>**
+>
+> One word from Courtney Rose, and this is changed, handed over or gone. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 <!-- unofficial:end -->
 
 <!-- readme-standard: 2026-11-02 -->
@@ -45,8 +49,8 @@ here. Four are left open, for what Courtney Rose may put there. It is not a logo
 | [`PROVENANCE.md`](PROVENANCE.md) | every picture, where it came from, and when |
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | what the placeholder is for, and how it leaves |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what the licenses cover, and what they leave out |
-| [`logo/`](logo/) | the placeholder, in four files. No mark of Courtney Rose's |
-| `photos/`, `art/` | nothing. This home shows no photograph of Courtney Rose: the picture is on [myarchitectera.com](https://myarchitectera.com/) |
+| [`logo/`](logo/) | the placeholder, in four files, and in small sizes with a clear ground in [`logo/clear/`](logo/clear/). No mark of Courtney Rose's |
+| `photos/`, `art/` | nothing. No photograph of Courtney Rose is kept in these repositories: the picture is on [myarchitectera.com](https://myarchitectera.com/) |
 | `banner/`, `assets/` | banners and icons |
 | [`scripts/draw-hours.py`](scripts/draw-hours.py) | draws the ring and every banner, from six colors and one figure |
 

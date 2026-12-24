@@ -1,6 +1,6 @@
 # <img src="assets/icons/book-open.svg" width="24" height="24" alt=""> The placeholder, and how it leaves
 
-*Written by the friend who set this home aside. Plain guidance, not Courtney Rose's rules: none were asked for.*
+*Written by the friend who made this home. Plain guidance, not Courtney Rose's rules: none were asked for.*
 
 - **It is a placeholder.** The open ring stands where a mark would go, so that a browser tab and a printed page have
   something in the corner. It is not a logo, a trademark or a suggestion of one.
