@@ -20,6 +20,6 @@ myarchitectera.com, from any other organization's pages or from any photograph.
 
 ## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> When a file arrives
 
-A helper adds one row for it: the file's name, what it shows, where it came from, who provided it and the date. A picture
-of Courtney Rose's comes only from a page Courtney Rose publishes, at web size, and one word takes it down. A picture is shown in public only after a person
+A helper adds one row for it: the file's name, what it shows, where it came from, who provided it and the date. No picture
+of Courtney Rose, and no mark of Courtney Rose's, is added unless Courtney Rose gives it. A picture is shown in public only after a person
 approves its folder in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).

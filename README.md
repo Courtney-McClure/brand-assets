@@ -1,3 +1,10 @@
+<!-- unofficial:start -->
+> [!IMPORTANT]
+> **Unofficial. This is not Courtney Rose's account, site or repository.** This home was made by a friend, Christopher
+> ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Courtney Rose. Courtney Rose has not been asked, and has not agreed to anything here.
+> The real front door is Courtney Rose's own site: **<https://myarchitectera.com/>**. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+<!-- unofficial:end -->
+
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 
@@ -16,7 +23,7 @@
 
 </div>
 
-**Set up for Courtney Rose by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub).** This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose. Courtney Rose's own site is <https://myarchitectera.com/>.
+One word from Courtney Rose changes this home, hands it over or closes it. Nothing here speaks for Courtney Rose.
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
@@ -39,7 +46,7 @@ here. Four are left open, for what Courtney Rose may put there. It is not a logo
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | what the placeholder is for, and how it leaves |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what the licenses cover, and what they leave out |
 | [`logo/`](logo/) | the placeholder, in four files. No mark of Courtney Rose's |
-| `photos/`, `art/` | nothing. The one photograph this home uses is on the CV site, with its own [`PROVENANCE.md`](https://github.com/Courtney-McClure/Courtney-McClure.github.io/blob/main/public/pictures/PROVENANCE.md) |
+| `photos/`, `art/` | nothing. This home shows no photograph of Courtney Rose: the picture is on [myarchitectera.com](https://myarchitectera.com/) |
 | `banner/`, `assets/` | banners and icons |
 | [`scripts/draw-hours.py`](scripts/draw-hours.py) | draws the ring and every banner, from six colors and one figure |
 
