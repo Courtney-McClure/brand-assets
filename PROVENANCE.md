@@ -9,6 +9,7 @@ myarchitectera.com, from any other organization's pages or from any photograph.
 | `logo/open-ring-placeholder-on-dark.svg` | the same, for a dark page | the same script | 2026-12-23 |
 | `logo/open-ring-tile-placeholder.svg` | the same on a deep tile: the tab icon, and the left corner of a printed page | the same script | 2026-12-23 |
 | `logo/open-ring-tile-placeholder-1024.png` | the tile at 1024 px, square, for the organization's picture, if one is wanted | the tile, drawn at that size by a browser | 2026-12-23 |
+| `logo/clear/open-ring-placeholder-on-light` and `-on-dark`: `.svg`, `-1024.png`, `-256.png`, `-64.png` | the placeholder with a clear ground, for a light page and for a dark one | the two placeholder drawings above, copied, and drawn at each size by a browser; nothing redrawn | 2026-12-24 |
 | `assets/banner.svg`, `banner/banner.svg` | this repository's banner, and one with the home's name | the same script | 2026-12-23 |
 | `assets/icons/` | the icons on these pages | Lucide (ISC), copied from the lab's template and recolored | 2026-12-23 |
 

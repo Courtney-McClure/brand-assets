@@ -38,7 +38,7 @@ here. Four are left open, for what Courtney Rose may put there. It is not a logo
 | [`PROVENANCE.md`](PROVENANCE.md) | every picture, where it came from, and when |
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | what the placeholder is for, and how it leaves |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what the licenses cover, and what they leave out |
-| [`logo/`](logo/) | the placeholder, in four files. No mark of Courtney Rose's |
+| [`logo/`](logo/) | the placeholder, in four files, and in small sizes with a clear ground in [`logo/clear/`](logo/clear/). No mark of Courtney Rose's |
 | `photos/`, `art/` | nothing. The one photograph this home uses is on the CV site, with its own [`PROVENANCE.md`](https://github.com/Courtney-McClure/Courtney-McClure.github.io/blob/main/public/pictures/PROVENANCE.md) |
 | `banner/`, `assets/` | banners and icons |
 | [`scripts/draw-hours.py`](scripts/draw-hours.py) | draws the ring and every banner, from six colors and one figure |
